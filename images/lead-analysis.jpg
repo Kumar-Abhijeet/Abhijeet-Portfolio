@@ -1,0 +1,26 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#leadGrad)" />
+  <text x="200" y="100" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">Lead Analysis</text>
+  <text x="200" y="125" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="white">Dashboard</text>
+  
+  <!-- Chart elements -->
+  <rect x="50" y="160" width="80" height="60" rx="5" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="2" />
+  <rect x="160" y="140" width="80" height="80" rx="5" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="2" />
+  <rect x="270" y="180" width="80" height="40" rx="5" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="2" />
+  
+  <!-- Icons -->
+  <circle cx="90" cy="50" r="12" fill="rgba(255,255,255,0.3)" />
+  <rect x="84" y="44" width="12" height="12" fill="white" />
+  
+  <circle cx="200" cy="50" r="12" fill="rgba(255,255,255,0.3)" />
+  <path d="M195 45 L200 50 L205 45 M195 55 L200 50 L205 55" stroke="white" stroke-width="2" fill="none" />
+  
+  <circle cx="310" cy="50" r="12" fill="rgba(255,255,255,0.3)" />
+  <circle cx="310" cy="50" r="6" fill="white" />
+</svg>

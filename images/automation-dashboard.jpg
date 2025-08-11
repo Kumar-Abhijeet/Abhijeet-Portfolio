@@ -1,0 +1,35 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="autoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#autoGrad)" />
+  <text x="200" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">Google Sheets</text>
+  <text x="200" y="75" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">Automation</text>
+  
+  <!-- Google Sheets icon -->
+  <rect x="80" y="110" width="60" height="80" rx="5" fill="white" />
+  <rect x="85" y="120" width="50" height="8" fill="#34a853" />
+  <rect x="85" y="135" width="50" height="5" fill="#e8f0fe" />
+  <rect x="85" y="145" width="50" height="5" fill="#e8f0fe" />
+  <rect x="85" y="155" width="50" height="5" fill="#e8f0fe" />
+  <rect x="85" y="165" width="50" height="5" fill="#e8f0fe" />
+  <rect x="85" y="175" width="50" height="5" fill="#e8f0fe" />
+  
+  <!-- Arrow -->
+  <path d="M160 150 L220 150" stroke="white" stroke-width="3" fill="none" />
+  <path d="M210 145 L220 150 L210 155" stroke="white" stroke-width="3" fill="none" />
+  
+  <!-- API/Database icon -->
+  <rect x="260" y="110" width="60" height="80" rx="5" fill="white" />
+  <circle cx="290" cy="135" r="8" fill="#4285f4" />
+  <circle cx="290" cy="155" r="8" fill="#ea4335" />
+  <circle cx="290" cy="175" r="8" fill="#fbbc04" />
+  
+  <!-- Automation indicator -->
+  <circle cx="200" cy="200" r="15" fill="rgba(255,255,255,0.2)" />
+  <path d="M195 200 C195 195, 205 195, 205 200 C205 205, 195 205, 195 200" stroke="white" stroke-width="2" fill="none" />
+  <text x="200" y="225" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Automated</text>
+</svg>
